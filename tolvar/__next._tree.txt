@@ -6,4 +6,4 @@
 :HL["/hs-landing-concept13/_next/static/media/c3913cede75b2e08-s.p.3s8yog2ik4-yl.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"tolvar","h":96,"c":"$Q2"}]]
-0:{"b":"z68S1FYpBz8vSX5_Ut48m","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"x1Qa5Zf5CEzzldPr8cQnV","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

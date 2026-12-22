@@ -5,4 +5,4 @@
 :HL["/hs-landing-concept13/_next/static/media/9c3a14bf42618ef4-s.p.2q2xrf88wug3q.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/hs-landing-concept13/_next/static/media/c3913cede75b2e08-s.p.3s8yog2ik4-yl.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"z68S1FYpBz8vSX5_Ut48m","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"x1Qa5Zf5CEzzldPr8cQnV","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
